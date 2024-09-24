@@ -11,4 +11,4 @@ Created a test-branch to implement `TestController.java`. Enabled portfolio crea
 # Devlog 3: Controller Implementation and H2 Testing
 Date: 25.09.2024
 
-Added more core functionalities by creating `PortfolioController` and `UserController` for user and portfolio management. Additionally, I performed H2 testing to verify that all endpoints functioned as expected.
+Added more core functionalities by creating `PortfolioController.java` and `UserController.java` for user and portfolio management. Additionally, I performed H2 testing to verify that all endpoints functioned as expected.
