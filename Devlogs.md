@@ -1,0 +1,9 @@
+# Devlog 1: Initial Setup
+Date: 24.09.2024
+
+Set up the Stock Valuation project using Spring Boot. Added key dependencies like Spring Web, Spring Data JPA, H2 Database (for testing), and Alpha Vantage API for real-time stock price retrieval. Managed dependencies using Maven, preparing the project for future expansion. Created core structure including domain models for `PortfolioUser.java`, `Portfolio.java`, `StockTransaction.java`, and `Stock.java`.
+
+# Devlog 2: Test Branch and Controller for Portfolio and Stock Transactions
+Date: 25.09.2024
+
+Created a test-branch to implement `TestController.java`. Enabled portfolio creation and stock buying via Postman using the `/create-user` and `/buy-stock` endpoints. Integrated `StockService.java` for fetching real-time prices from Alpha Vantage. Used H2 database for local testing of portfolio and stock transaction functionalities, ensuring correct interaction with database tables.
