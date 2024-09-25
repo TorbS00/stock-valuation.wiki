@@ -17,3 +17,10 @@ Added more core functionalities by creating `PortfolioController.java` and `User
 Date: 25.09.2024
 
 Integrated MySQL as the main database for the project and replaced sensitive credentials with environment variables using the dotenv library for secure configuration. A new API key was generated and the old one was terminated.
+
+# Devlog 5: Portfolio View and Stock Transactions using thymeleaf
+Date: 25.09.2024
+
+* Implemented website functionality for users to view their portfolio.
+* Added the ability for users to buy and sell stocks within their portfolio.
+* The portfolio page dynamically displays stock transactions and updates based on user actions.
