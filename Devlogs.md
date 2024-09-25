@@ -12,3 +12,8 @@ Created a test-branch to implement `TestController.java`. Enabled portfolio crea
 Date: 25.09.2024
 
 Added more core functionalities by creating `PortfolioController.java` and `UserController.java` for user and portfolio management. Additionally, I performed H2 testing to verify that all endpoints functioned as expected.
+
+# Devlog 4: MySQL Integration and Environment Variables Setup
+Date: 25.09.2024
+
+Integrated MySQL as the main database for the project and replaced sensitive credentials with environment variables using the dotenv library for secure configuration. A new API key was generated and the old one was terminated.
