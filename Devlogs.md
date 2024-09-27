@@ -24,3 +24,8 @@ Date: 25.09.2024
 * Implemented website functionality for users to view their portfolio.
 * Added the ability for users to buy and sell stocks within their portfolio.
 * The portfolio page dynamically displays stock transactions and updates based on user actions.
+
+# Devlog 6: Project Improvements and Error Handling
+Date: 26.09.2024
+
+Added the default 404 page to handle "Page Not Found" errors, ensuring users don't encounter random error pages. Cleaned up unnecessary dependencies from the project and implemented basic CSS improvements for a cleaner layout. Performed various code cleanups to improve readability and maintainability.
