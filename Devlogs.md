@@ -30,7 +30,7 @@ Date: 26.09.2024
 
 Added the default 404 page to handle "Page Not Found" errors, ensuring users don't encounter random error pages. Cleaned up unnecessary dependencies from the project and implemented basic CSS improvements for a cleaner layout. Performed various code cleanups to improve readability and maintainability.
 
-# Devlog 7: RestClieent & SQL
+# Devlog 7: RestClient & SQL
 Date: 28.09.2024 -> 30.09.2024
 
 Refactored the project to replace CloseableHttpClient with the more modern and efficient RestClient for handling API requests. Additionally, performed code-cleanup to remove unused imports and redundant code. Introduced SQL schema files for structured database initialization, ensuring consistent table creation across environments.
