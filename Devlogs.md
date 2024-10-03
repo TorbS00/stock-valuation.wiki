@@ -34,3 +34,8 @@ Added the default 404 page to handle "Page Not Found" errors, ensuring users don
 Date: 28.09.2024 -> 30.09.2024
 
 Refactored the project to replace CloseableHttpClient with the more modern and efficient RestClient for handling API requests. Additionally, performed code-cleanup to remove unused imports and redundant code. Introduced SQL schema files for structured database initialization, ensuring consistent table creation across environments.
+
+# Devlog 8: Design & SQL
+Date: 03.10.2024
+
+Refactored the domain entities, repositories, and controllers to simplify the overall design and improve maintainability. This update streamlined the handling of stock transactions, making it easier to manage user portfolios. Additionally, a new portfolio website design was implemented along with necessary SQL modifications to support the updated structure.
